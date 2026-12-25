@@ -301,4 +301,8 @@ public final class Main {
             throw new PreprocessException(at + ex.getMessage(), ex);
         }
     }
+
+    public static void main(String[] args) {
+        CmdOption.main(args);
+    }
 }
